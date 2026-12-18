@@ -1,6 +1,6 @@
 `timescale 1ns/1ps
 
-module tb (
+module adder_subtractor_8bit (
     input  wire       clk,
     input  wire       rst_n,      // reset sinkron, aktif rendah
     input  wire [7:0] a,
